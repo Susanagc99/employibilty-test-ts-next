@@ -1,9 +1,7 @@
 # Technical Test – Employability Assessment  
-**Stack:** TypeScript + Next.js 15  
-**API:** Rick and Morty (https://rickandmortyapi.com)  
 ---
 
-# Documentation of Corrections and Improvements
+## Documentation of Corrections and Improvements
 
 ## Main Problems Found
 
@@ -198,12 +196,9 @@ The project is now maintainable, scalable and follows Next.js and TypeScript bes
 ---
 
 # Prueba Técnica – Evaluación de Empleabilidad  
-**Stack:** TypeScript + Next.js 15  
-**API:** Rick and Morty (https://rickandmortyapi.com)  
-
 ---
 
-# Documentación de Correcciones y Mejoras Realizadas
+## Documentación de Correcciones y Mejoras Realizadas
 
 ## Principales Problemas Encontrados
 
