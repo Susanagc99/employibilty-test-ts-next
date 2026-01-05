@@ -1,4 +1,7 @@
-export async function getCharacters() {
+import { ApiResponse } from "@/types/character"
+
+export async function getCharacters(): Promise<ApiResponse> {
   const response = await fetch("https://rickandmortyapi.com/api/character")
-  return response
+  const data: ApiResponse = await response.json()
+  return data
 }

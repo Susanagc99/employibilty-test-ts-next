@@ -18,7 +18,7 @@ export default function FiltersPanel({
           <input
             type="text"
             className="form-control"
-            placeholder="Buscar personaje..."
+            placeholder="Search character..."
             value={search}
             onChange={e => onSearchChange(e.target.value)}
           />
@@ -30,7 +30,7 @@ export default function FiltersPanel({
             value={status}
             onChange={e => onStatusChange(e.target.value)}
           >
-            <option value="all">Todos</option>
+            <option value="all">All</option>
             <option value="Alive">Alive</option>
             <option value="Dead">Dead</option>
             <option value="unknown">Unknown</option>
